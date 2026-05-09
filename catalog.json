@@ -1,0 +1,1566 @@
+[
+  {
+    "name": "OPQ32r",
+    "url": "https://www.shl.com/products/product-catalog/view/opq32r/",
+    "test_type": "P",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Occupational Personality Questionnaire - measures 32 personality characteristics relevant to workplace performance. Widely used for selection and development across all levels. Assesses competencies, work styles, and behavioral preferences.",
+    "job_levels": [
+      "Director",
+      "Entry-Level",
+      "Executive",
+      "Front Line Manager",
+      "General Population",
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Supervisor"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology",
+      "Sales",
+      "Customer Service",
+      "Contact Center"
+    ]
+  },
+  {
+    "name": "Verify Numerical Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-numerical-reasoning-1/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures ability to work with numerical data, statistics and financial information in workplace contexts. Used for roles requiring data analysis and quantitative reasoning.",
+    "job_levels": [
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology",
+      "Sales"
+    ]
+  },
+  {
+    "name": "Verify Verbal Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-verbal-reasoning/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures ability to evaluate written information and draw logical conclusions. Suitable for roles requiring communication and language comprehension.",
+    "job_levels": [
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Verify Inductive Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-inductive-reasoning/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures ability to identify patterns and rules in abstract material. Tests strategic thinking and problem-solving ability.",
+    "job_levels": [
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Verify Deductive Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-deductive-reasoning/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures ability to draw logical conclusions from given information. Tests analytical and critical reasoning skills.",
+    "job_levels": [
+      "Director",
+      "Entry-Level",
+      "Executive",
+      "Front Line Manager",
+      "General Population",
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Supervisor"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Verify G+",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-g/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": true,
+    "description": "General Ability test combining numerical, deductive and inductive reasoning. Adaptive and suitable for all levels. Measures overall cognitive ability.",
+    "job_levels": [
+      "Director",
+      "Entry-Level",
+      "Executive",
+      "Front Line Manager",
+      "General Population",
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Supervisor"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology",
+      "Sales",
+      "Clerical"
+    ]
+  },
+  {
+    "name": "Verify Numerical Ability",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-numerical-ability/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Next-generation numerical ability test measuring quantitative workplace skills. 20 minutes, 16 items. Measures deriving numerical problems, calculating equations, working with data.",
+    "job_levels": [
+      "Director",
+      "Entry-Level",
+      "Executive",
+      "Front Line Manager",
+      "General Population",
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Supervisor"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Verify Verbal Ability",
+    "url": "https://www.shl.com/products/product-catalog/view/verify-verbal-ability/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Next-generation verbal ability test for language comprehension in workplace contexts.",
+    "job_levels": [
+      "Director",
+      "Entry-Level",
+      "Executive",
+      "Front Line Manager",
+      "General Population",
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Supervisor"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "SHL Verify Interactive - Numerical Reasoning",
+    "url": "https://www.shl.com/products/product-catalog/view/shl-verify-interactive-numerical-reasoning/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Interactive format of numerical reasoning. Mobile-first design. Assesses how candidates comprehend numerical information in various formats.",
+    "job_levels": [
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Motivational Questionnaire (MQ)",
+    "url": "https://www.shl.com/products/product-catalog/view/motivational-questionnaire-mqm5/",
+    "test_type": "P",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures what motivates and engages individuals at work across 18 motivating factors including achievement, autonomy, affiliation, recognition.",
+    "job_levels": [
+      "Director",
+      "Entry-Level",
+      "Executive",
+      "Front Line Manager",
+      "General Population",
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Supervisor"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology",
+      "Sales"
+    ]
+  },
+  {
+    "name": "Global Skills Development Report",
+    "url": "https://www.shl.com/products/product-catalog/view/global-skills-development-report/",
+    "test_type": "A E B C D P",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Comprehensive development report combining multiple assessments. Provides insights across ability, personality, behavior, competencies, and development areas.",
+    "job_levels": [
+      "Director",
+      "Executive",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology"
+    ]
+  },
+  {
+    "name": ".NET Framework 4.5",
+    "url": "https://www.shl.com/products/product-catalog/view/net-framework-4-5/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for .NET Framework 4.5 development skills. Assesses developers on core .NET concepts, CLR, assemblies, and framework features.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": ".NET MVC (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-mvc-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for ASP.NET MVC framework. Covers controllers, views, models, routing in web application development.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": ".NET MVVM (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-mvvm-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for .NET MVVM pattern and data binding concepts.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": ".NET WCF (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-wcf-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Windows Communication Foundation for service-oriented development.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": ".NET WPF (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-wpf-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Windows Presentation Foundation UI development.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": ".NET XAML (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/net-xaml-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for XAML markup language in .NET development.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "ADO.NET (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ado-net-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for ADO.NET data access technology and database connectivity.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Java 8 (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/java-8-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Java 8 programming language. Covers streams, lambdas, generics, OOP, collections, and Java 8 features.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Java Coding (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/java-coding-new/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Coding simulation for Java programming. Candidates write and debug Java code in a real IDE environment. Tests practical programming skills.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Python (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/python-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Python programming language covering syntax, data structures, OOP, and standard libraries.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Python Coding (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/python-coding-new/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Coding simulation for Python programming. Tests practical Python coding skills in a hands-on environment.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "JavaScript (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/javascript-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for JavaScript programming including ES6+, DOM manipulation, asynchronous patterns, and web APIs.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "JavaScript Coding (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/javascript-coding-new/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Coding simulation for JavaScript skills. Tests real-world JavaScript programming ability.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "SQL (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sql-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for SQL database query language. Covers SELECT, joins, aggregations, subqueries, and database design.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology",
+      "Business"
+    ]
+  },
+  {
+    "name": "SQL Coding (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/sql-coding-new/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Coding simulation for SQL. Tests practical database querying and manipulation skills.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "C++ (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/c-plus-plus-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for C++ programming language. Covers OOP, memory management, templates, STL.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "C# (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/c-sharp-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for C# programming language in .NET ecosystem.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "PHP (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/php-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for PHP web programming language and server-side development.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Ruby (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/ruby-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Ruby programming language including Rails framework concepts.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Swift (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/swift-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Swift programming language for iOS and macOS development.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Kotlin (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/kotlin-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Kotlin programming language for Android and JVM development.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Scala (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/scala-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Scala functional and object-oriented programming language.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Go (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/go-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Go (Golang) programming language for systems and cloud development.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "R (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/r-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for R statistical programming language used in data science and analytics.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology",
+      "Business"
+    ]
+  },
+  {
+    "name": "HTML/CSS (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/html-css-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for HTML and CSS web development skills including layouts, responsiveness.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "React (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/react-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for React JavaScript framework including hooks, state management, and component patterns.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Angular (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/angular-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Angular web application framework including TypeScript, services, and RxJS.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Node.js (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/node-js-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Node.js server-side JavaScript runtime environment and npm ecosystem.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Spring Framework (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/spring-framework-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Java Spring Framework including Spring Boot, MVC, Security, and dependency injection.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Amazon Web Services (AWS) (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for AWS cloud platform covering EC2, S3, Lambda, RDS, VPC, and core services.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Microsoft Azure (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-azure-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Microsoft Azure cloud services and deployment.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Docker (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/docker-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Docker containerization including images, containers, Docker Compose.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Kubernetes (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/kubernetes-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Kubernetes container orchestration, pods, services, deployments.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Git (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/git-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Git version control system, branching, merging, workflows.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Linux (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/linux-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Linux operating system, command line, file systems, process management.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Accounts Payable (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-payable-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for accounts payable processes and procedures.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "job_families": [
+      "Business",
+      "Clerical"
+    ]
+  },
+  {
+    "name": "Accounts Payable Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-payable-simulation-new/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Realistic simulation of accounts payable work tasks.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "job_families": [
+      "Business",
+      "Clerical"
+    ]
+  },
+  {
+    "name": "Accounts Receivable (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-receivable-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for accounts receivable processes and procedures.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "job_families": [
+      "Business",
+      "Clerical"
+    ]
+  },
+  {
+    "name": "Accounts Receivable Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/accounts-receivable-simulation-new/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Realistic simulation of accounts receivable work tasks.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "job_families": [
+      "Business",
+      "Clerical"
+    ]
+  },
+  {
+    "name": "Basic Excel Simulation (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/basic-excel-simulation-new/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Simulation testing basic Microsoft Excel skills including formatting, formulas, and navigation.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population",
+      "Clerical"
+    ],
+    "job_families": [
+      "Business",
+      "Clerical"
+    ]
+  },
+  {
+    "name": "Microsoft Excel (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-excel-new/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Simulation for comprehensive Microsoft Excel skills including pivot tables, advanced formulas, and data analysis.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "General Population"
+    ],
+    "job_families": [
+      "Business",
+      "Clerical"
+    ]
+  },
+  {
+    "name": "Microsoft Word (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-word-new/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Simulation for Microsoft Word document creation and editing skills.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "job_families": [
+      "Business",
+      "Clerical"
+    ]
+  },
+  {
+    "name": "Microsoft PowerPoint (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-powerpoint-new/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Simulation for Microsoft PowerPoint presentation creation skills.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "job_families": [
+      "Business",
+      "Clerical"
+    ]
+  },
+  {
+    "name": "Microsoft Outlook (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/microsoft-outlook-new/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Simulation for Microsoft Outlook email and calendar management.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "job_families": [
+      "Business",
+      "Clerical"
+    ]
+  },
+  {
+    "name": "Customer Service Situational Judgement Test",
+    "url": "https://www.shl.com/products/product-catalog/view/customer-service-situational-judgement-test/",
+    "test_type": "B",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "SJT measuring judgment in customer service scenarios. Assesses handling customer complaints, empathy, and service orientation.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population",
+      "Supervisor"
+    ],
+    "job_families": [
+      "Customer Service",
+      "Contact Center"
+    ]
+  },
+  {
+    "name": "Sales Representative Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/sales-representative-solution/",
+    "test_type": "B P A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Comprehensive assessment for sales representatives covering personality, cognitive ability, and situational judgment.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional"
+    ],
+    "job_families": [
+      "Sales"
+    ]
+  },
+  {
+    "name": "Workplace English Language Test (WELT)",
+    "url": "https://www.shl.com/products/product-catalog/view/workplace-english-language-test-welt/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures English language proficiency in workplace contexts. Covers reading, writing, listening comprehension.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population",
+      "Graduate",
+      "Mid-Professional"
+    ],
+    "job_families": [
+      "Business",
+      "Contact Center",
+      "Customer Service"
+    ]
+  },
+  {
+    "name": "Management and Graduate Item Bank (MGIB)",
+    "url": "https://www.shl.com/products/product-catalog/view/management-and-graduate-item-bank/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "High-level cognitive ability tests for management and graduate candidates. Verbal and numerical reasoning at advanced level.",
+    "job_levels": [
+      "Director",
+      "Executive",
+      "Graduate",
+      "Manager",
+      "Mid-Professional"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Critical Reasoning Test Battery (CRTB)",
+    "url": "https://www.shl.com/products/product-catalog/view/critical-reasoning-test-battery-2/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Advanced reasoning battery for managerial and professional roles requiring critical analysis.",
+    "job_levels": [
+      "Director",
+      "Executive",
+      "Manager",
+      "Mid-Professional"
+    ],
+    "job_families": [
+      "Business"
+    ]
+  },
+  {
+    "name": "Customer Contact Simulation (CCS)",
+    "url": "https://www.shl.com/products/product-catalog/view/customer-contact-simulation/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Realistic simulation for customer contact and service center roles. Assesses multitasking, data entry, and customer interaction.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population",
+      "Supervisor"
+    ],
+    "job_families": [
+      "Contact Center",
+      "Customer Service"
+    ]
+  },
+  {
+    "name": "Typing Test (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/typing-test-new/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures typing speed and accuracy. Used for data entry, clerical, and contact center roles.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "job_families": [
+      "Clerical",
+      "Contact Center"
+    ]
+  },
+  {
+    "name": "Data Entry (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/data-entry-new/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures data entry speed and accuracy for administrative and clerical positions.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "job_families": [
+      "Clerical",
+      "Business"
+    ]
+  },
+  {
+    "name": "Safety Attitudes Questionnaire (SAQ)",
+    "url": "https://www.shl.com/products/product-catalog/view/safety-attitudes-questionnaire/",
+    "test_type": "P",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures safety attitudes and behaviors for high-risk industrial environments. Used in oil and gas, manufacturing, and utilities.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population",
+      "Supervisor"
+    ],
+    "job_families": [
+      "Safety",
+      "Manufacturing"
+    ]
+  },
+  {
+    "name": "Mechanical Comprehension Test (MCT1)",
+    "url": "https://www.shl.com/products/product-catalog/view/mechanical-comprehension-mct1/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures understanding of mechanical and physical principles. Used for engineering, trades, and technical roles.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population",
+      "Mid-Professional"
+    ],
+    "job_families": [
+      "Safety",
+      "Manufacturing"
+    ]
+  },
+  {
+    "name": "Verbal Application (VA1)",
+    "url": "https://www.shl.com/products/product-catalog/view/verbal-application-va1/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures verbal application skills for clerical and administrative roles. Focuses on everyday language use.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population",
+      "Supervisor"
+    ],
+    "job_families": [
+      "Clerical",
+      "Business"
+    ]
+  },
+  {
+    "name": "Numerical Application (NA1)",
+    "url": "https://www.shl.com/products/product-catalog/view/numerical-application-na1/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures numerical skills for clerical and administrative roles including basic arithmetic.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population",
+      "Supervisor"
+    ],
+    "job_families": [
+      "Clerical",
+      "Business"
+    ]
+  },
+  {
+    "name": "Checking (CS4)",
+    "url": "https://www.shl.com/products/product-catalog/view/checking-cs4/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures attention to detail and error-checking accuracy for clerical and administrative positions.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "job_families": [
+      "Clerical"
+    ]
+  },
+  {
+    "name": "Graduate 8.0 (g8.0)",
+    "url": "https://www.shl.com/products/product-catalog/view/graduate-8-0/",
+    "test_type": "B P",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "SHL Job-Focused Assessment for graduate-level positions. Measures work-relevant behaviors and personality traits.",
+    "job_levels": [
+      "Graduate",
+      "Entry-Level"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Coding Simulation",
+    "url": "https://www.shl.com/products/product-catalog/view/coding-simulation/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Comprehensive coding simulation for software developer assessment. Hands-on real-world programming tasks.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Salesforce (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/salesforce-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Salesforce CRM platform.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology",
+      "Sales"
+    ]
+  },
+  {
+    "name": "UNIX (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/unix-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for UNIX operating system administration and commands.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Cybersecurity (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/cyber-security-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for cybersecurity concepts, threats, protocols, and security practices.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Machine Learning (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/machine-learning-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for machine learning algorithms, techniques, and data science concepts.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Data Science (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/data-science-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for data science methodologies, statistical analysis, and visualization.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Graduate"
+    ],
+    "job_families": [
+      "Information Technology",
+      "Business"
+    ]
+  },
+  {
+    "name": "Selenium (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/selenium-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Selenium testing framework for web application automation testing.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Agile Software Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/agile-software-development-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for Agile methodologies including Scrum, Kanban, and Agile principles.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Manager"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "JIRA (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/jira-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for JIRA project management and issue tracking tool.",
+    "job_levels": [
+      "Entry-Level",
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Quality Management (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/quality-management-new/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Knowledge test for quality management principles, QA processes and testing methodologies.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Technology Professional 8.0 Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/technology-professional-8-0-solution/",
+    "test_type": "B P A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Comprehensive assessment solution for technology professional roles. Combines cognitive ability with personality assessment tailored to IT professionals.",
+    "job_levels": [
+      "Graduate",
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Core Supervisory Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/core-supervisory-solution/",
+    "test_type": "B P A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Assessment solution for supervisory roles covering leadership, team management, and operational skills.",
+    "job_levels": [
+      "Supervisor",
+      "Front Line Manager"
+    ],
+    "job_families": [
+      "Business",
+      "Manufacturing"
+    ]
+  },
+  {
+    "name": "Occupational Personality Questionnaire (OPQ32)",
+    "url": "https://www.shl.com/products/product-catalog/view/opq32/",
+    "test_type": "P",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Full version of OPQ measuring 32 personality characteristics for workplace performance. Provides detailed behavioral insights.",
+    "job_levels": [
+      "Director",
+      "Entry-Level",
+      "Executive",
+      "Front Line Manager",
+      "General Population",
+      "Graduate",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor",
+      "Supervisor"
+    ],
+    "job_families": [
+      "Business",
+      "Information Technology",
+      "Sales",
+      "Customer Service"
+    ]
+  },
+  {
+    "name": "Universal Competency Framework 360",
+    "url": "https://www.shl.com/products/product-catalog/view/universal-competency-framework-360/",
+    "test_type": "D C",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "360 feedback tool based on SHL's Universal Competency Framework for development purposes.",
+    "job_levels": [
+      "Director",
+      "Executive",
+      "Manager",
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Business"
+    ]
+  },
+  {
+    "name": "Automating Work (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/automating-work/",
+    "test_type": "K",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Measures skills in using automation tools, scripts, and workflow automation technologies.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology",
+      "Business"
+    ]
+  },
+  {
+    "name": "Contact Center Phone Solution",
+    "url": "https://www.shl.com/products/product-catalog/view/contact-center-phone-solution/",
+    "test_type": "S B",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Simulation and behavioral assessment for contact center phone-based roles.",
+    "job_levels": [
+      "Entry-Level",
+      "General Population"
+    ],
+    "job_families": [
+      "Contact Center"
+    ]
+  },
+  {
+    "name": "Numerical Reasoning (CRTB)",
+    "url": "https://www.shl.com/products/product-catalog/view/numerical-reasoning-crtb/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Advanced numerical reasoning from the Critical Reasoning Test Battery for senior professional roles.",
+    "job_levels": [
+      "Director",
+      "Executive",
+      "Manager"
+    ],
+    "job_families": [
+      "Business"
+    ]
+  },
+  {
+    "name": "Verbal Reasoning (CRTB)",
+    "url": "https://www.shl.com/products/product-catalog/view/verbal-reasoning-crtb/",
+    "test_type": "A",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Advanced verbal reasoning from the Critical Reasoning Test Battery for senior professional roles.",
+    "job_levels": [
+      "Director",
+      "Executive",
+      "Manager"
+    ],
+    "job_families": [
+      "Business"
+    ]
+  },
+  {
+    "name": "SHL Coding Pro (Java)",
+    "url": "https://www.shl.com/products/product-catalog/view/coding-pro-java/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Advanced Java coding simulation with real-world programming challenges for experienced developers.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "SHL Coding Pro (Python)",
+    "url": "https://www.shl.com/products/product-catalog/view/coding-pro-python/",
+    "test_type": "S",
+    "remote_testing": true,
+    "adaptive_irt": false,
+    "description": "Advanced Python coding simulation for experienced developers and data engineers.",
+    "job_levels": [
+      "Mid-Professional",
+      "Professional Individual Contributor"
+    ],
+    "job_families": [
+      "Information Technology"
+    ]
+  },
+  {
+    "name": "Adobe Experience Manager (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/adobe-experience-manager-new/",
+    "test_type": "K"
+  },
+  {
+    "name": "Adobe Photoshop CC",
+    "url": "https://www.shl.com/products/product-catalog/view/adobe-photoshop-cc/",
+    "test_type": "K"
+  },
+  {
+    "name": "Aeronautical Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/aeronautical-engineering-new/",
+    "test_type": "K"
+  },
+  {
+    "name": "Aerospace Engineering (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/aerospace-engineering-new/",
+    "test_type": "K"
+  },
+  {
+    "name": "Agile Software Development",
+    "url": "https://www.shl.com/products/product-catalog/view/agile-software-development/",
+    "test_type": "K"
+  },
+  {
+    "name": "Agile Testing (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/agile-testing-new/",
+    "test_type": "K"
+  },
+  {
+    "name": "AI Skills",
+    "url": "https://www.shl.com/products/product-catalog/view/ai-skills/",
+    "test_type": "P"
+  },
+  {
+    "name": "Amazon Web Services (AWS) Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/amazon-web-services-aws-development-new/",
+    "test_type": "K"
+  },
+  {
+    "name": "Android Development (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/android-development-new/",
+    "test_type": "K"
+  },
+  {
+    "name": "Angular 6 (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/angular-6-new/",
+    "test_type": "K"
+  },
+  {
+    "name": "AngularJS (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/angularjs-new/",
+    "test_type": "K"
+  },
+  {
+    "name": "Apache Hadoop (New)",
+    "url": "https://www.shl.com/products/product-catalog/view/apache-hadoop-new/",
+    "test_type": "K"
+  }
+]
