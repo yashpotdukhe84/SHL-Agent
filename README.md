@@ -2,6 +2,12 @@
 
 An independent, conversational assessment-catalog recommendation project. Describe a job role and the skills you want to assess, and the agent suggests relevant entries from the project's saved SHL catalog. It helps explore assessments, not evaluate or rank applicants.
 
+## Live demo
+
+**[Open Assessment Advisor](https://shl-assessment-agent-3wbn.onrender.com/)** · [API docs](https://shl-assessment-agent-3wbn.onrender.com/docs) · [Health check](https://shl-assessment-agent-3wbn.onrender.com/health)
+
+Hosted on Render's Free web service plan. The first request after idle periods may take longer to load. The recommended default catalog mode is enabled and no Claude credentials are required.
+
 ## What works
 
 - Browser chat with clarification, recommendations, follow-up constraints, comparison, and reset.
@@ -87,7 +93,7 @@ Tests cover the API, homepage and assets, catalog filtering, role-specific recom
 
 ## Deployment
 
-The repository includes `render.yaml` for a Python web service and `Dockerfile` for container deployment. A deployment of the updated version has not yet been performed.
+The repository includes `render.yaml` for a Python web service and `Dockerfile` for container deployment. The application is deployed on Render at https://shl-assessment-agent-3wbn.onrender.com/, using the default catalog mode.
 
 For a Render web service using this repo:
 
